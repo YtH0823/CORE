@@ -43,6 +43,4 @@ Dataset： The images and annotation files for CORE can be found at [[https://pa
 
 Due to restrictions on Google Street View, the dataset release will not include the raw street-view images themselves. Instead, each image is assigned a unique identifier (ID). Researchers can independently retrieve the corresponding images using their own API keys through the Google Street View API https://www.google.com/streetview/.
 
-##  Model
-Model weights for PLANET  can be download at [https://pan.baidu.com/s/1AFe6cnofZ4UOF8-CAepyFw](https://pan.baidu.com/s/1AFe6cnofZ4UOF8-CAepyFw)    （code:c5yb）
 
