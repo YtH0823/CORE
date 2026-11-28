@@ -39,7 +39,7 @@ Cross-modal Geo-localization (CMGL) matches ground-level text descriptions with 
 
 
 ##  Datasets
-Dataset： The images and annotation files for CORE can be found at [[https://pan.baidu.com/s/17pBtWM5zFcTHL2dMVasO9Q](https://pan.baidu.com/s/17pBtWM5zFcTHL2dMVasO9Q)] （code:pkc1）
+Dataset： The images and annotation files for CORE can be found at [([https://pan.baidu.com/s/17pBtWM5zFcTHL2dMVasO9Q](https://pan.baidu.com/s/1firqRyMp8VK18EXDcsyZ6g))]  （code:jube）
 
 Due to restrictions on Google Street View, the dataset release will not include the raw street-view images themselves. Instead, each image is assigned a unique identifier (ID). Researchers can independently retrieve the corresponding images using their own API keys through the Google Street View API https://www.google.com/streetview/.
 
