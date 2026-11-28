@@ -15,7 +15,7 @@
 
 ## 🔥 Update
 - **2026.3.9** The paper is post on arXiv!([CORE](https://arxiv.org/abs/2603.08491))
-
+- **2026.10.5** The paper is accepted by ISPRS2026!
 
 ##  Abstract
 <p align="justify">
