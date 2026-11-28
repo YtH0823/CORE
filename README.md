@@ -1,3 +1,4 @@
+
 <h1 align="center">Global Cross-Modal Geo-Localization: A Million-Scale Dataset and a Physical Consistency Learning Framework</h1>
 
 <p align="center">
@@ -38,7 +39,10 @@ Cross-modal Geo-localization (CMGL) matches ground-level text descriptions with 
 
 
 ##  Datasets
-The complete CORE dataset and source code will be made publicly available upon acceptance.
+Dataset： The images and annotation files for CORE can be found at [[https://pan.baidu.com/s/17pBtWM5zFcTHL2dMVasO9Q](https://pan.baidu.com/s/17pBtWM5zFcTHL2dMVasO9Q)] （code:pkc1）
+
+Due to restrictions on Google Street View, the dataset release will not include the raw street-view images themselves. Instead, each image is assigned a unique identifier (ID). Researchers can independently retrieve the corresponding images using their own API keys through the Google Street View API https://www.google.com/streetview/.
 
 ##  Model
-Model weights for PLANET (on CORE and other datasets) will be released upon acceptance.
+Model weights for PLANET  can be download at [https://pan.baidu.com/s/1AFe6cnofZ4UOF8-CAepyFw](https://pan.baidu.com/s/1AFe6cnofZ4UOF8-CAepyFw)    （code:c5yb）
+
